@@ -6,7 +6,7 @@ function Media({ mediaParams, id, onLoaded }) {
   const mediaContainer = useRef();
 
   useEffect(() => {
-    if ( typeof mediaParams === 'object' && mediaParams.params && Object.keys(mediaParams.params).length) {
+    if (typeof mediaParams === 'object' && mediaParams.params && Object.keys(mediaParams.params).length) {
       try {
         const media = H5P.newRunnable(mediaParams, id, H5P.jQuery(mediaContainer.current));
         H5P.on(media, 'loaded', onLoaded);

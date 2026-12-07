@@ -63,13 +63,13 @@ function Export() {
   }
 
   useEffect(() => {
-    if ( exportObject ) {
+    if (exportObject) {
       attachExport();
     }
   }, [exportObject]);
 
   useEffect(() => {
-    if ( exportDocument ) {
+    if (exportDocument) {
       H5P.$window.on('resize', () => exportDocument.trigger('resize'));
     }
   }, [exportDocument]);

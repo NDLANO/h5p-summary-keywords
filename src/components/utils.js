@@ -32,7 +32,7 @@ export function stripHTML(html) {
 export function sanitizeParams(params) {
   const filterResourceList = (element) => Object.keys(element).length !== 0 && element.constructor === Object;
   const handleObject = (sourceObject) => {
-    if ( sourceObject === undefined || sourceObject === null || !filterResourceList(sourceObject)) {
+    if (sourceObject === undefined || sourceObject === null || !filterResourceList(sourceObject)) {
       return sourceObject;
     }
     return Object.keys(sourceObject).reduce((aggregated, current) => {
@@ -122,7 +122,7 @@ export const breakpoints = () => {
  * @return {number}
  */
 export function getRatio(container) {
-  if ( !container) {
+  if (!container) {
     return;
   }
   const computedStyles = window.getComputedStyle(container);
