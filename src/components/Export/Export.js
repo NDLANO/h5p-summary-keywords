@@ -77,7 +77,7 @@ function Export() {
   function getExportObject() {
     const {
       params: {
-        header,
+        header = '',
         description = '',
       },
     } = context;
@@ -88,14 +88,16 @@ function Export() {
       essay = '',
     } = collectExportValues();
 
+    const filteredKeywords = keywords.filter((keyword) => keyword && keyword.trim() !== '');
+
     return Object.assign({}, translations, {
       mainTitle: header,
       description: stripHTML(description),
       hasResources: resources.length > 0,
       resources: resources,
       keywordHeader: translate('headerKeywords'),
-      hasKeywords: keywords.length > 0,
-      keywordsList: keywords.join(', '),
+      hasKeywords: filteredKeywords.length > 0,
+      keywordsList: filteredKeywords.join(', '),
       essayHeader: translate('essayHeader'),
       essay: essay,
       hasEssay: essay && essay.length !== 0,
