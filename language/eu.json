@@ -38,13 +38,6 @@
         {
           "label": "Enable retry?",
           "description": "Tick off this if you want the user to be able to retry"
-        },
-        {
-          "label": "Number of keywords",
-          "description": "Set the number of keywords the user has to provide"
-        },
-        {
-          "label": "Allow the user to exceed the maximum number of keywords"
         }
       ]
     },

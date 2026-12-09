@@ -38,13 +38,6 @@
         {
           "label": "Activar tentar de novo?",
           "description": "Marca isto se queres que o usuario poida tentar de novo"
-        },
-        {
-          "label": "Número de palabras chave",
-          "description": "Establece o número de palabras chave que debe proporcionar o usuario"
-        },
-        {
-          "label": "Permitir que o usuario supere o número máximo de palabras chave"
         }
       ]
     },

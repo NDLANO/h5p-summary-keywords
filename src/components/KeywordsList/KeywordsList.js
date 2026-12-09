@@ -6,10 +6,6 @@ function KeywordsList() {
 
   const context = useKeywordsContext();
   const {
-    behaviour: {
-      numberOfKeywords = 10,
-      allowExceedOfKeywords,
-    },
     translate,
     collectExportValues,
     registerReset,
@@ -22,14 +18,8 @@ function KeywordsList() {
 
   useEffect(() => context.trigger('resize'), [keywordList]);
 
-  function isAddingDisabled() {
-    return keywordList.length >= numberOfKeywords && allowExceedOfKeywords !== true;
-  }
-
   function addKeyword() {
-    if (!isAddingDisabled()) {
-      setKeywords([...keywordList, '']);
-    }
+    setKeywords([...keywordList, '']);
   }
 
   function handleDelete(index) {
@@ -67,8 +57,6 @@ function KeywordsList() {
         aria-label={`${textAddKeyword}`}
         type={'button'}
         onClick={addKeyword}
-        aria-disabled={isAddingDisabled()}
-        disabled={isAddingDisabled()}
       >
         <div>
           <span className={'fa fa-plus'} />

@@ -38,13 +38,6 @@
         {
           "label": "¿Habilitar Intentar de nuevo?",
           "description": "Marcar esto si quiere que el usuario pueda volver a intentarlo"
-        },
-        {
-          "label": "Número de palabras clave",
-          "description": "Establece la cantidad de palabras clave que el usuario debe proporcionar"
-        },
-        {
-          "label": "Permitir que el usuario supere el número máximo de palabras clave"
         }
       ]
     },

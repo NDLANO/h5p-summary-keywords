@@ -38,13 +38,6 @@
         {
           "label": "Tillat å ta på nytt?",
           "description": "Kryss av hvis du vil at brukeren skal kunne besvare på nytt"
-        },
-        {
-          "label": "Antall nøkkelord",
-          "description": "Hvor mange nøkkelord skal brukeren opprette?"
-        },
-        {
-          "label": "Tillat brukeren å overskride det maksimale antallet søkeord"
         }
       ]
     },
